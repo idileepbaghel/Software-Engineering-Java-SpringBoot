@@ -14,6 +14,9 @@ public class Main {
         Student s1 = new Student("Mohit", "20", "10/10/2010", "8979623884");
         s1.toString();
 
+        System.out.println("15");
+        System.out.println(3.33+"3");
+
         //
         // JDK -> Platform Dependent
         // JRE+JVM -> 
